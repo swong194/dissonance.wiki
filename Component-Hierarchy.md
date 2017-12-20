@@ -12,7 +12,7 @@
 * SessionFormContainer
   * SessionForm
 
-![](https://wireframe.cc/pro/pp/69257222b132786)
+![](https://i.imgur.com/ymorIiz.png)
 
 ## Server Page / Direct Message Page / Friend's Page
 * ChatFormContainer
