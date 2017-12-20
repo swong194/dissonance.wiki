@@ -1,5 +1,4 @@
-Welcome to the dissonance wiki!
-
+# Dissonance Design Documents
 
 * [MVP List](https://github.com/swong194/dissonance/wiki/MVP-List)
 * [Database Schema](https://github.com/swong194/dissonance/wiki/Database-Schema)
