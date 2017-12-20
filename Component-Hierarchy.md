@@ -10,30 +10,30 @@
 
 ## Session Form
 * SessionFormContainer
- * SessionForm
+  * SessionForm
 
 ## Server Page / Direct Message Page / Friend's Page
 * ChatFormContainer
- * ServerTextChannelShow
- * ChatForm
+  * ServerTextChannelShow
+  * ChatForm
 
 * Server Container
- * UsersServers
- * ServerForm
- * DirectMessages
+  * UsersServers
+  * ServerForm
+  * DirectMessages
 
 ## Server Page
 * Channel Container
- * TextChannels
- * Invite User 
+  * TextChannels
+  * Invite User 
 
 * ServerUsersContainer
   * ServerUserShow
 
 ## Direct Message Page/ Friends Page
 * UsersDirectMessagesContainer
- * DirectMessagesUsers
+  * DirectMessagesUsers
 
 ## Friends Page
 * FriendsShowPageIndex
- * FriendForm
+  * FriendForm
