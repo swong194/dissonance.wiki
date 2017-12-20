@@ -13,6 +13,7 @@
   * SessionForm
 
 ![](https://i.imgur.com/ymorIiz.png)
+![](https://i.imgur.com/6zpgzZl.png)
 
 ## Server Page / Direct Message Page / Friend's Page
 * ChatFormContainer
@@ -32,10 +33,16 @@
 * ServerUsersContainer
   * ServerUserShow
 
+![](https://i.imgur.com/kRwQtBm.png)
+
 ## Direct Message Page/ Friends Page
 * UsersDirectMessagesContainer
   * DirectMessagesUsers
 
+![](https://i.imgur.com/Z0jRBhR.png)
+
 ## Friends Page
 * FriendsShowPageIndex
   * FriendForm
+
+![](https://i.imgur.com/Bt3iWYe.png)
