@@ -12,6 +12,8 @@
 * SessionFormContainer
   * SessionForm
 
+![](https://wireframe.cc/pro/pp/69257222b132786)
+
 ## Server Page / Direct Message Page / Friend's Page
 * ChatFormContainer
   * ServerTextChannelShow
