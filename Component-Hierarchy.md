@@ -12,5 +12,28 @@
 * SessionFormContainer
  * SessionForm
 
-## Server Page 
-** test
+## Server Page / Direct Message Page / Friend's Page
+* ChatFormContainer
+ * ServerTextChannelShow
+ * ChatForm
+
+* Server Container
+ * UsersServers
+ * ServerForm
+ * DirectMessages
+
+## Server Page
+* Channel Container
+ * TextChannels
+ * Invite User 
+
+* ServerUsersContainer
+  * ServerUserShow
+
+## Direct Message Page/ Friends Page
+* UsersDirectMessagesContainer
+ * DirectMessagesUsers
+
+## Friends Page
+* FriendsShowPageIndex
+ * FriendForm
