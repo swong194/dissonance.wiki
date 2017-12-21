@@ -1,7 +1,8 @@
 Wireframes
 
-![](https://i.imgur.com/ymorIiz.png)
-![](https://i.imgur.com/6zpgzZl.png)
-![](https://i.imgur.com/kRwQtBm.png)
-![](https://i.imgur.com/Z0jRBhR.png)
-![](https://i.imgur.com/Bt3iWYe.png)
+![](https://i.imgur.com/UIBfZur.png)
+![](https://i.imgur.com/tHWB1no.png)
+![](https://i.imgur.com/YajGRPQ.png)
+![](https://i.imgur.com/JYkNu0a.png)
+![](https://i.imgur.com/FVtz08q.png)
+![](https://i.imgur.com/3rlg3Dq.png)
