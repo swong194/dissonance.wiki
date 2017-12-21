@@ -1,5 +1,7 @@
 State
 
+```javascript
+
 {
   entities: {
     users: {
@@ -53,44 +55,30 @@ State
         id:1,
         chatLog:1,
         owner: 2,
-        name: 'coolChannel'
+        name: 'coolChannel',
+        messages: [1,2,3]
       },
       2: {
         id:2,
         chatLog:2,
         owner: 1,
-        name: 'channelOfFun'
+        name: 'channelOfFun',
+        messages:[4]
       },
       3: {
         id:3,
         chatLog:3,
         owner: 2,
-        name: 'coolChannel'
-      },
-      4: {
-        id:4,
-        chatLog: 4,
-        owner: [1,2]
-      }
-    },
-    chatLogs: {
-      1:{
-        id:1,
-        messages: [1,2,3]
-      },
-      2:{
-        id:2,
-        messages:[4]
-      },
-      3:{
-        id:3,
+        name: 'coolChannel',
         messages:[]
       },
       4: {
         id:4,
+        chatLog: 4,
+        owner: [1,2],
         messages:[5,6]
       }
-    }
+    },
     messages:{
       1:{
         id:1,
