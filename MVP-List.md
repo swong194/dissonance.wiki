@@ -8,6 +8,6 @@ MVPs
 6. Messaging
 7. Friends
 
-**Bonus:** AWS Image Hosting
+**BONUS:** AWS Image Hosting
 
 **BONUS:** Voice Channels
