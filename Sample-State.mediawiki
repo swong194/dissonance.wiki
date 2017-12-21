@@ -5,26 +5,31 @@ State
     users: {
       1: {
         id:1,
+        username: 'firstUser',
         status: 'online',
         icon: 'default.jpeg'
       },
       2: {
         id:2,
+        username: 'secondUser',
         status: 'offline',
         icon: 'default.jpeg'
       },
       3: {
         id:3,
+        username: 'thirdUser',
         status: 'away',
         icon: 'dragon.jpeg'
       },
       4: {
         id:4,
+        username: 'fourthUser',
         status: 'online',
         icon: 'hellokitty.jpeg'
       },
       5: {
         id:5,
+        username: 'differentName',
         status: 'online',
         icon: 'default.jpeg'
       }
