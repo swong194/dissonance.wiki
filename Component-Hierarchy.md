@@ -45,7 +45,7 @@
 * DirectMessagesContainer
   *MessageForm
 
-![](https://i.imgur.com/fcTw4ya.png)
+![](https://i.imgur.com/FVtz08q.png)
 
 ## Friends Page
 * FriendsShowPageIndex
