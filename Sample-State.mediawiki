@@ -155,5 +155,5 @@ State
   }
 }
 
-//Direct Messages will be a special server, each peer to peer direct message will be a text channel in itself
-//Direct Message server will display a list of persons who have made a direct message instead of displaying text channels
+- Direct Messages will be a special server, each peer to peer direct message will be a text channel in itself
+- Direct Message server will display a list of persons who have made a direct message instead of displaying text channels
