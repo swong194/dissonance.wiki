@@ -52,17 +52,20 @@ State
       1: {
         id:1,
         chatLog:1,
-        owner: 2
+        owner: 2,
+        name: 'coolChannel'
       },
       2: {
         id:2,
         chatLog:2,
-        owner: 1
+        owner: 1,
+        name: 'channelOfFun'
       },
       3: {
         id:3,
         chatLog:3,
-        owner: 2
+        owner: 2,
+        name: 'coolChannel'
       },
       4: {
         id:4,
