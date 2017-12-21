@@ -1,7 +1,7 @@
 State
 
-```javascript
 
+```javascript
 {
   entities: {
     users: {
