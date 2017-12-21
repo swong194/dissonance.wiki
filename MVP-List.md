@@ -3,9 +3,9 @@ MVPs
 1. Heroku Deployment
 2. Authenticating User
 3. Production ReadMe
-4. Servers/TextChannels
-5. Messaging
-6. Friends
-7. Icons
+4. Servers
+5. TextChannels
+6. Messaging
+7. Friends
 
 **BONUS:** Voice Channels
