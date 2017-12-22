@@ -7,13 +7,15 @@ Dissonance Routes
 * `/friends`
 * `/friends/:id`
 * `/server/:id`
-* `/server/:id/textChannel/:textChannelId`
+* `/textChannel/:textChannelId` - appropriate server would render based on textChannelId
 
 # API Endpoints
 
 `Users`
 * `GET /api/users` - Get users for a feature
 * `POST /api/users` - Create new user
+* `GET /api/users/:id` - Get specific user
+* `Patch /api/users/:id` - Update properties of user
 
 `Servers`
 * `GET /api/servers` - Get servers
