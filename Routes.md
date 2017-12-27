@@ -3,11 +3,10 @@ Dissonance Routes
 # Frontend Routes
 * `/login`
 * `/signup`
-* `/users/:userId`
-* `/friends`
-* `/friends/:id`
+* `/servers/@me`
 * `/server/:id`
-* `/textChannel/:textChannelId` - appropriate server would render based on textChannelId
+* `/servers/@me/textChannel/:textChannelId`
+* `/textChannel/:textChannelId`
 
 # API Endpoints
 
