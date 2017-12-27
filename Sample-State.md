@@ -4,7 +4,7 @@ State
 ```javascript
 {
   entities: {
-    users: {
+    friends: {
       1: {
         id:1,
         username: 'firstUser',
@@ -131,21 +131,23 @@ State
     friendPage: true/false,
     directMessagePage: true/false
   },
-  errors: {
-    login: ["Incorrect username/password combination"]
-  },
   session: {
-    id: 1,
-    username: 'firstUser',
-    userFriends: [1,2,3,4],
-    pendingFriends:[5],
-    blocked:[],
-    userServers: [1,2],
-    icon: 'coolimg.jpeg',
-    status: 'online'
+    errors: {
+      login: ["Incorrect username/password combination"]
+    },
+    currentUser: {
+      id: 1,
+      username: 'firstUser',
+      friends: [1,2,3,4],
+      directMessageServer:[1],
+      pendingFriends:[5],
+      blocked:[],
+      userServers: [1,2],
+      icon: 'coolimg.jpeg',
+      status: 'online'
+    }
   }
 }
-
 - Direct Messages will be a special server, each peer to peer direct message will be a text channel in itself
 
 - Direct Message server will display a list of persons who have made a direct message instead of displaying text channels
