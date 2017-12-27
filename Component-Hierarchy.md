@@ -13,16 +13,11 @@
   * NewUserForm
   * SessionForm
 
-![](https://i.imgur.com/UIBfZur.png)
-![](https://i.imgur.com/tHWB1no.png)
-
 ## Server Page / Direct Message Page / Friend's Page
 * Server Container
   * UsersServers
   * ServerForm
   * DirectMessages
-
-![](https://i.imgur.com/YajGRPQ.png)
 
 ## Server Page
 * TextChannelMessages
@@ -36,8 +31,6 @@
 * ServerUsersContainer
   * ServerUserShow
 
-![](https://i.imgur.com/JYkNu0a.png)
-
 ## Direct Message Page/ Friends Page
 * FriendsContainer
   * DirectMessagesList
@@ -45,10 +38,6 @@
 * DirectMessagesContainer
   *MessageForm
 
-![](https://i.imgur.com/FVtz08q.png)
-
 ## Friends Page
 * FriendsShowPageIndex
   * FriendForm
-
-![](https://i.imgur.com/3rlg3Dq.png)
