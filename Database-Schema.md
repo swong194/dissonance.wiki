@@ -52,7 +52,7 @@
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
 
-## `TextChannelServer - TextChannelServerJoinTable` - for Direct Messages
+## `TextChannelServerJoinTable - for Direct Messages`
 | Column        | Data Type         | Details  |
 | :------------- |:-------------| :-----|
 | id     | integer | not null, primary key |
