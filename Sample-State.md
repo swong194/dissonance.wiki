@@ -120,7 +120,7 @@ State
     directMessageServer: {
       1:{
         id:1,
-        owner: [1,2]
+        owner: 1
         textChannel: 4
       }
     }
