@@ -20,9 +20,11 @@
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
 
-*user_id and friend_id is unique
+  * index on [user_id, friend_id]
+  * user_id references Users
+  * friend_id references Users
 
-## `Server`
+## `Servers`
 | Column        | Data Type         | Details  |
 | :------------- |:-------------| :-----|
 | id     | integer | not null, primary key |
@@ -30,6 +32,8 @@
 | owner_id | integer     |    not null, add index|
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
+
+  * owner_id references Users
 
 ## `UserServerJoinTable`
 
@@ -41,7 +45,9 @@
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
 
-*user_id and server_id is unique
+  * index on [user_id, server_id is unique]
+  * user_id references Users
+  * server_id references Servers
 
 ## `TextChannels`
 | Column        | Data Type         | Details  |
@@ -52,6 +58,8 @@
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
 
+  * server_id references Servers
+
 ## `TextChannelServerJoinTable - for Direct Messages`
 | Column        | Data Type         | Details  |
 | :------------- |:-------------| :-----|
@@ -61,7 +69,8 @@
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
 
-*server_id and text_channel_id are unique
+  * index on [server_id, text_channel_id]
+  * server_id references Servers
 
 ## `Messages`
 | Column        | Data Type         | Details  |
@@ -69,6 +78,10 @@
 | id     | integer | not null, primary key |
 | body     | text | not null |
 | author_id    | integer  |   not null, add index, foreign_key |
-| textChannel_id | integer |    not null, add index, foreign_key |
+| text_channel_id | integer |    not null, add index, foreign_key |
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
+
+  * polymorphic
+  * author_id references Users
+  * text_channel_id references TextChannels
