@@ -30,6 +30,7 @@
 | id     | integer | not null, primary key |
 | name      | string      |   not null, add index unique |
 | owner_id | integer     |    not null, add index|
+| direct_message| boolean | not null |
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
 
