@@ -4,9 +4,9 @@ Dissonance Routes
 * `/login`
 * `/signup`
 * `/servers/@me`
-* `/server/:id`
 * `/servers/@me/textChannel/:textChannelId`
-* `/textChannel/:textChannelId`
+* `/server/:id`
+* `/servers/:id/textChannel/:textChannelId`
 
 # API Endpoints
 
