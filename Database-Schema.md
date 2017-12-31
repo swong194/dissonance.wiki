@@ -7,6 +7,7 @@
 | id     | integer | not null, primary key |
 | username      | string      |   not null, add index, unique |
 | session_token | string      |    not null, add index, unique |
+| password_digest | string      |    not null |
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
 
