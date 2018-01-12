@@ -4,38 +4,7 @@ State
 ```javascript
 {
   entities: {
-    friends: {
-      1: {
-        id:1,
-        username: 'firstUser',
-        status: 'online',
-        icon: 'default.jpeg'
-      },
-      2: {
-        id:2,
-        username: 'secondUser',
-        status: 'offline',
-        icon: 'default.jpeg'
-      },
-      3: {
-        id:3,
-        username: 'thirdUser',
-        status: 'away',
-        icon: 'dragon.jpeg'
-      },
-      4: {
-        id:4,
-        username: 'fourthUser',
-        status: 'online',
-        icon: 'hellokitty.jpeg'
-      },
-      5: {
-        id:5,
-        username: 'differentName',
-        status: 'online',
-        icon: 'default.jpeg'
-      }
-    },
+    friends: [1,2,3],
     servers: {
       1: {
         id: 1,
@@ -53,29 +22,26 @@ State
     textChannels: {
       1: {
         id:1,
-        chatLog:1,
         owner: 2,
         name: 'coolChannel',
         messages: [1,2,3]
       },
       2: {
         id:2,
-        chatLog:2,
         owner: 1,
         name: 'channelOfFun',
         messages:[4]
       },
       3: {
         id:3,
-        chatLog:3,
         owner: 2,
         name: 'coolChannel',
         messages:[]
       },
       4: {
         id:4,
-        chatLog: 4,
-        owner: [1,2],
+        name: 'general',
+        owner: 1,
         messages:[5,6]
       }
     },
@@ -118,7 +84,7 @@ State
       }
     },
     directMessageServer: {
-      1:{
+      19:{
         id:1,
         owner: 1
         textChannel: 4
@@ -126,10 +92,8 @@ State
     }
   },
   ui: {
-    loading: true/false,
-    serverPage: true/false,
-    friendPage: true/false,
-    directMessagePage: true/false
+    serverCreationModal: true/false,
+    serverUpdateModal: true/false,
   },
   session: {
     errors: {
@@ -138,16 +102,6 @@ State
     currentUser: {
       id: 1,
       username: 'firstUser',
-      friends: [1,2,3,4],
-      directMessageServer:[1],
-      pendingFriends:[5],
-      blocked:[],
-      userServers: [1,2],
-      icon: 'coolimg.jpeg',
-      status: 'online'
     }
   }
 }
-- Direct Messages will be a special server, each peer to peer direct message will be a text channel in itself
-
-- Direct Message server will display a list of persons who have made a direct message instead of displaying text channels
