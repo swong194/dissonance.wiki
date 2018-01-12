@@ -16,14 +16,14 @@
 | Column        | Data Type         | Details  |
 | :------------- |:-------------| :-----|
 | id     | integer | not null, primary key |
-| user_id    | integer     |   not null, add index, foreign key |
-| friend_id | integer     |    not null, add index, foreign key |
+| user_one    | integer     |   not null, add index, foreign key |
+| user_two | integer     |    not null, add index, foreign key |
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
 
-  * index on [user_id, friend_id]
-  * user_id references Users
-  * friend_id references Users
+  * index on [user_one, user_two]
+  * user_one references Users
+  * user_two references Users
 
 ## `Servers`
 | Column        | Data Type         | Details  |
