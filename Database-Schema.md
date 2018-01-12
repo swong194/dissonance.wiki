@@ -37,7 +37,7 @@
 
   * owner_id references Users
 
-## `UserServerJoinTable`
+## `ServerMembership`
 
 | Column        | Data Type         | Details  |
 | :------------- |:-------------| :-----|
@@ -60,18 +60,6 @@
 | created_at | dateTime      |    not null |
 | updated_at | dateTime      |    not null |
 
-  * server_id references Servers
-
-## `TextChannelServerJoinTable - for Direct Messages`
-| Column        | Data Type         | Details  |
-| :------------- |:-------------| :-----|
-| id     | integer | not null, primary key |
-| server_id    | integer      |   not null, add index, foreign_key |
-| text_channel_id | integer     |    not null, add index, foreign_key |
-| created_at | dateTime      |    not null |
-| updated_at | dateTime      |    not null |
-
-  * index on [server_id, text_channel_id]
   * server_id references Servers
 
 ## `Messages`
